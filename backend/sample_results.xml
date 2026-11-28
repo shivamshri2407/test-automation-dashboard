@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<testsuites>
+    <testsuite name="PUSCH_UL_Regression" tests="4">
+
+        <testcase
+            name="PUSCH_DMRS_Config"
+            time="0.120">
+        </testcase>
+
+        <testcase
+            name="PUSCH_Timing_Window"
+            time="0.950">
+
+            <failure message="Timing mismatch detected">
+                Timing mismatch on symbol 4
+            </failure>
+
+        </testcase>
+
+        <testcase
+            name="PUSCH_MultiSlot"
+            time="0.700">
+        </testcase>
+
+        <testcase
+            name="PUSCH_HighSpeed"
+            time="0.300">
+
+            <skipped />
+
+        </testcase>
+
+    </testsuite>
+</testsuites>

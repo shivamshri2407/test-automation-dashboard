@@ -1,0 +1,71 @@
+.test-case-history {
+  padding: 30px;
+  background: #f5f7fa;
+  min-height: 100vh;
+}
+
+.history-back-button {
+  padding: 8px 14px;
+  margin-bottom: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+}
+
+.history-back-button:hover {
+  background: #f9fafb;
+}
+
+.test-case-history h1 {
+  margin: 0 0 25px;
+}
+
+.test-case-info {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 25px;
+}
+
+.test-case-info h2 {
+  margin: 0 0 8px;
+}
+
+.test-case-info p {
+  margin: 0;
+  color: #6b7280;
+}
+
+.history-container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  overflow-x: auto;
+}
+
+.history-container h2 {
+  margin-top: 0;
+}
+
+.history-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.history-container th,
+.history-container td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.history-container th {
+  background: #f9fafb;
+}
+
+.history-container tr:hover {
+  background: #f9fafb;
+}

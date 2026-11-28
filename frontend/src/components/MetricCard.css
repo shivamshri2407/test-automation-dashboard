@@ -1,0 +1,58 @@
+.dashboard {
+  padding: 30px;
+  background: #f5f7fa;
+  min-height: 100vh;
+}
+
+.dashboard h1 {
+  margin-bottom: 25px;
+}
+
+.metrics-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 100px;
+}
+
+.suites-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.suite-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.suite-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
+}
+
+.suite-card h2 {
+  margin: 0 0 10px;
+  font-size: 20px;
+}
+
+.suite-card p {
+  margin: 0 0 20px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* View Suite link */
+.suite-link {
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.suite-link:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,32 @@
+.pass-rate-trend {
+  margin-top: 30px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.pass-rate-trend h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.pass-rate-trend table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.pass-rate-trend th,
+.pass-rate-trend td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.pass-rate-trend th {
+  background: #f9fafb;
+}
+
+.pass-rate-trend tbody tr:hover {
+  background: #f9fafb;
+}

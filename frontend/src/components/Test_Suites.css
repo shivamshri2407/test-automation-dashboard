@@ -1,0 +1,82 @@
+.test-suites {
+  padding: 30px;
+  background: #f5f7fa;
+  min-height: 100vh;
+}
+
+.test-suites h1 {
+  margin: 0 0 25px;
+  font-size: 28px;
+}
+
+/* Suite cards container */
+.suites-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Individual suite card */
+.suite-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.suite-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
+}
+
+.suite-card h2 {
+  margin: 0 0 10px;
+  font-size: 20px;
+}
+
+.suite-card p {
+  margin: 0 0 20px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* View Suite link */
+.suite-link {
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.suite-link:hover {
+  text-decoration: underline;
+}
+
+/* Back to Dashboard */
+.suites-back-button {
+  padding: 8px 14px;
+  margin-bottom: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+}
+
+.suites-back-button:hover {
+  background: #f9fafb;
+}
+
+/* Smaller screens */
+@media (max-width: 900px) {
+  .suites-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .suites-container {
+    grid-template-columns: 1fr;
+  }
+}

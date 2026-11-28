@@ -1,0 +1,42 @@
+.flaky-tests {
+  padding: 30px;
+  background: #f5f7fa;
+  min-height: 100vh;
+}
+
+.flaky-tests h1 {
+  margin: 0 0 25px;
+  font-size: 28px;
+}
+
+.flaky-tests-container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.flaky-tests-container h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.flaky-tests-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.flaky-tests-container th,
+.flaky-tests-container td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.flaky-tests-container th {
+  background: #f9fafb;
+}
+
+.flaky-tests-container tr:hover {
+  background: #f9fafb;
+}
